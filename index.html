@@ -7,7 +7,7 @@
 <style>
 :root{color-scheme:dark;--lar:#ff6a13}*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:#0b0d11;color:#fff;font:500 16px/1.35 Overpass,system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
-#tela,#tela canvas{position:fixed;inset:0;display:block}#tela{opacity:0;transition:opacity .9s}.pronto #tela{opacity:1}
+#tela,#tela canvas{position:fixed;inset:0;display:block}.jogando #tela{cursor:grab}.jogando #tela.arrasta{cursor:grabbing}#tela{opacity:0;transition:opacity .9s}.pronto #tela{opacity:1}
 button,select,a.b{font:700 16px Overpass,system-ui,sans-serif;color:inherit;border:0;cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}[hidden]{display:none!important}
 #capa{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:clamp(20px,5vw,56px);background:linear-gradient(0deg,rgba(8,9,12,.92),rgba(8,9,12,.55) 45%,rgba(8,9,12,0) 75%);transition:opacity .5s}.jogando #capa{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
 h1{font-weight:900;font-size:clamp(34px,7.4vw,74px);line-height:1;letter-spacing:-.02em;max-width:13ch;text-wrap:balance}#capa p{max-width:56ch;font-size:clamp(16px,2vw,19px);color:#e3e5ea}
