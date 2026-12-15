@@ -1,0 +1,1 @@
+{"ox": 598000, "oy": 7781500, "x1": 620000, "y1": 7813500, "bloco": 1000, "lado": 500, "margem": 160, "cx": 609000, "cy": 7797500, "base": 600, "praca_sete": [611087.4, 7797114.9], "nota": "grade global: quadrado (i,j) cobre x de ox+500i a ox+500(i+1), y de oy+500j; jogo: x = utm_x - cx, z = cy - utm_y, y = altitude - base"}
