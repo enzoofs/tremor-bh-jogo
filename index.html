@@ -92,6 +92,10 @@ body #cartao h2{font-style:italic;text-transform:uppercase;letter-spacing:.04em;
 body #cartao dl{grid-template-columns:max-content 1fr;gap:6px 14px;padding:10px 0;border-block:1px solid rgba(255,255,255,.1)}body #cartao dt{color:#aab1bd;font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;align-self:center}body #cartao dd{font-size:16px}
 body #cartao dd:first-of-type{color:var(--lar);font-size:22px;font-weight:900}
 body #cartao button{border-radius:3px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);text-transform:uppercase;font-weight:900;letter-spacing:.06em;font-size:13px;background:linear-gradient(180deg,#2c313b,#1a1d24)}body #cartao button:first-child{background:linear-gradient(180deg,#ff9a52,#ff6a13 60%,#e4560a);color:#160f09}
+
+/* placar do GRAU: no meio, em cima, grande; laranja quando termina */
+#grau{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 92px);translate:-50% 0;text-align:center;pointer-events:none;z-index:4;text-shadow:0 2px 14px rgba(0,0,0,.7)}#grau b{display:block;font-size:54px;font-weight:900;font-style:italic;line-height:1;font-variant-numeric:tabular-nums}#grau span{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#d8dce3}#grau.fim b{color:var(--lar)}#grau.fim span{color:#fff}
+@media(pointer:coarse){#grau{top:calc(env(safe-area-inset-top) + 196px)}#grau b{font-size:44px}}
 </style></head><body>
 <div id="tela"></div><div id="escuro"></div>
 <div id="capa"><h1>Dirija por BH</h1>
@@ -105,5 +109,5 @@ body #cartao button{border-radius:3px;clip-path:polygon(8px 0,100% 0,calc(100% -
 <div id="diag" hidden></div><div id="pe" class="ui"><button id="rec" aria-label="Esconder medições" aria-expanded="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div id="vel"><div id="kmh">0</div><span>km/h</span></div><div class="ler"><h2>Medido na rua <button id="oque" type="button" aria-label="O que é esse número?">?</button></h2><div id="medido"></div></div><div class="ler"><h2 id="onde">Sentido no jogo</h2><div id="sentido"></div></div><div class="ler" id="tmed" hidden><h2>Trânsito medido</h2><div id="tmedv"></div></div><div id="sis"><canvas id="sismo"></canvas></div></div>
 <div id="legenda" class="ui" hidden><div><i style="background:#22c55e"></i>lisa</div><div><i style="background:#a3e635"></i>normal</div><div><i style="background:#f59e0b"></i>ruim</div><div><i style="background:#ef4444"></i>muito ruim</div><div><i style="background:#ff3fae"></i>buraqueira</div><div><i style="background:#3a3f4c"></i>ninguém mediu</div></div>
 <div id="ped" class="ui"><div id="joy" role="slider" aria-label="Direção" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0"><i id="joyk"></i></div><button id="bf">Frear</button><button id="bg">Acelerar</button><button id="bw" hidden>Grau</button></div>
-<div id="aviso" role="status"></div><div id="fim"><p></p></div>
+<div id="grau" class="ui" hidden aria-live="polite"><b></b><span></span></div><div id="aviso" role="status"></div><div id="fim"><p></p></div>
 <script type="module" src="jogo.js"></script></body></html>
